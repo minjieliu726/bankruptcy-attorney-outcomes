@@ -1,0 +1,25 @@
+chapter,outcome,representation,cases,median_days,p25_days,p75_days
+7,"Closed, discharge withheld",Represented,2613,116.0,100.0,148.0
+7,"Closed, discharge withheld",Pro se,727,126.0,105.0,172.0
+7,"Closed, no discharge (other)",Represented,425,472.0,234.0,809.0
+7,"Closed, no discharge (other)",Pro se,164,146.0,97.5,361.75
+7,Discharged,Represented,279563,100.0,95.0,106.0
+7,Discharged,Pro se,15388,103.0,97.0,118.0
+7,Dismissed: fee or documents,Represented,1723,57.0,31.0,131.0
+7,Dismissed: fee or documents,Pro se,3840,35.0,19.0,52.25
+7,Dismissed: other or abuse,Represented,2087,100.0,64.0,167.0
+7,Dismissed: other or abuse,Pro se,2410,66.0,45.0,106.0
+7,Dismissed: plan payments,Represented,210,592.0,364.5,1033.75
+7,Dismissed: plan payments,Pro se,26,298.0,183.75,630.0
+13,"Closed, discharge withheld",Represented,2924,1905.0,1279.0,2025.0
+13,"Closed, discharge withheld",Pro se,37,477.0,218.0,1982.0
+13,"Closed, no discharge (other)",Represented,1017,1796.0,454.0,1998.0
+13,"Closed, no discharge (other)",Pro se,33,165.0,13.0,1066.0
+13,Discharged,Represented,90611,1868.0,1387.0,1951.0
+13,Discharged,Pro se,344,1523.0,268.75,1929.5
+13,Dismissed: fee or documents,Represented,5149,66.0,35.0,166.0
+13,Dismissed: fee or documents,Pro se,9665,31.0,19.0,49.0
+13,Dismissed: other or abuse,Represented,30342,256.0,122.0,604.0
+13,Dismissed: other or abuse,Pro se,5028,48.0,38.0,84.0
+13,Dismissed: plan payments,Represented,50105,468.0,242.0,852.0
+13,Dismissed: plan payments,Pro se,999,102.0,71.0,185.0

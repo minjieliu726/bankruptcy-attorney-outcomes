@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or its results, please cite it as below."
+title: "Does a Lawyer Change the Outcome? Attorney Representation in U.S. Consumer Bankruptcy, FY 2025"
+authors:
+  - family-names: Liu
+    given-names: Minjie
+version: 1.0.0
+date-released: 2026-12-10
+license: MIT
+repository-code: "https://github.com/minjieliu726/bankruptcy-attorney-outcomes"
+keywords:
+  - bankruptcy
+  - pro se litigants
+  - access to justice
+  - Federal Judicial Center Integrated Database
+  - fixed effects
+  - exact matching

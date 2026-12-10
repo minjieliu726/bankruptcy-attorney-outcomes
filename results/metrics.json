@@ -1,0 +1,133 @@
+{
+  "source": {
+    "dataset": "FJC Integrated Database, bankruptcy petitions, FY 2025 snapshot",
+    "file": "cpbankfy25_0.zip",
+    "sha256": "633ac642e73b5a79c216397c602db473d3587f9547676a349f63f5c769872f83",
+    "fiscal_year": "2024-10-01 to 2025-09-30"
+  },
+  "closed_cases": {
+    "cases": 505430,
+    "pro_se_pct": 7.65
+  },
+  "chapter_7": {
+    "cases": 309176,
+    "pro_se_cases": 22555,
+    "pro_se_pct": 7.3,
+    "discharged_pct_represented": 97.5,
+    "dismissed_fee_or_documents_pct_represented": 0.6,
+    "dismissed_any_pct_represented": 1.4,
+    "fee_waived_pct_represented": 1.7,
+    "fee_installments_pct_represented": 14.7,
+    "prior_filing_pct_represented": 5.8,
+    "median_days_to_fee_or_documents_dismissal_represented": 57.0,
+    "discharged_pct_pro_se": 68.2,
+    "dismissed_fee_or_documents_pct_pro_se": 17.0,
+    "dismissed_any_pct_pro_se": 27.8,
+    "fee_waived_pct_pro_se": 34.6,
+    "fee_installments_pct_pro_se": 39.0,
+    "prior_filing_pct_pro_se": 16.8,
+    "median_days_to_fee_or_documents_dismissal_pro_se": 35.0,
+    "discharge_gap_pp_raw": -29.3,
+    "discharge_gap_pp_exact_match": -23.5,
+    "discharge_gap_pp_exact_match_ci": [
+      -27.7,
+      -20.1
+    ],
+    "discharge_gap_pp_lpm_fe": -25.9,
+    "discharge_gap_pp_lpm_fe_ci": [
+      -29.7,
+      -22.1
+    ],
+    "discharge_gap_pp_logit_fe": -26.8,
+    "exact_match_pro_se_matched_pct": 88.2,
+    "discharge_gap_pp_lpm_fe_se": 1.94,
+    "discharge_gap_pp_with_schedules_and_finances": -15.3,
+    "represented_discharges_filed_2019_2020_pct": 0.4
+  },
+  "chapter_13": {
+    "cases": 196254,
+    "pro_se_cases": 16106,
+    "pro_se_pct": 8.2,
+    "discharged_pct_represented": 50.3,
+    "dismissed_fee_or_documents_pct_represented": 2.9,
+    "dismissed_any_pct_represented": 47.5,
+    "fee_waived_pct_represented": 0.0,
+    "fee_installments_pct_represented": 22.2,
+    "prior_filing_pct_represented": 34.6,
+    "median_days_to_fee_or_documents_dismissal_represented": 66.0,
+    "discharged_pct_pro_se": 2.1,
+    "dismissed_fee_or_documents_pct_pro_se": 60.0,
+    "dismissed_any_pct_pro_se": 97.4,
+    "fee_waived_pct_pro_se": 0.0,
+    "fee_installments_pct_pro_se": 53.7,
+    "prior_filing_pct_pro_se": 50.4,
+    "median_days_to_fee_or_documents_dismissal_pro_se": 31.0,
+    "discharge_gap_pp_raw": -48.2,
+    "discharge_gap_pp_exact_match": -32.3,
+    "discharge_gap_pp_exact_match_ci": [
+      -38.1,
+      -26.0
+    ],
+    "discharge_gap_pp_lpm_fe": -36.7,
+    "discharge_gap_pp_lpm_fe_ci": [
+      -40.5,
+      -32.9
+    ],
+    "discharge_gap_pp_logit_fe": -34.2,
+    "exact_match_pro_se_matched_pct": 84.9,
+    "discharge_gap_pp_lpm_fe_se": 1.92,
+    "discharge_gap_pp_with_schedules_and_finances": -30.0,
+    "represented_discharges_filed_2019_2020_pct": 67.0
+  },
+  "representation_changes": {
+    "pro_se_at_filing_represented_at_closing": 1103,
+    "represented_at_filing_pro_se_at_closing": 1485
+  },
+  "filing_cohort": {
+    "cases": 158963,
+    "filed": "2024-10-01 to 2025-01-31",
+    "window_days": 180,
+    "ch7_represented_cases": 88774,
+    "ch7_represented_dismissed_pct": 1.1,
+    "ch7_represented_dismissed_pct_day30": 0.2,
+    "ch7_represented_dismissed_pct_day60": 0.5,
+    "ch7_represented_dismissed_pct_day90": 0.7,
+    "ch7_represented_dismissals_on_day45": 2,
+    "ch7_represented_dismissals_on_day46": 15,
+    "ch7_pro_se_cases": 7177,
+    "ch7_pro_se_dismissed_pct": 26.1,
+    "ch7_pro_se_dismissed_pct_day30": 9.2,
+    "ch7_pro_se_dismissed_pct_day60": 18.5,
+    "ch7_pro_se_dismissed_pct_day90": 22.2,
+    "ch7_pro_se_dismissals_on_day45": 14,
+    "ch7_pro_se_dismissals_on_day46": 72,
+    "ch13_represented_cases": 57749,
+    "ch13_represented_dismissed_pct": 13.0,
+    "ch13_represented_dismissed_pct_day30": 0.9,
+    "ch13_represented_dismissed_pct_day60": 2.8,
+    "ch13_represented_dismissed_pct_day90": 5.8,
+    "ch13_represented_dismissals_on_day45": 26,
+    "ch13_represented_dismissals_on_day46": 68,
+    "ch13_pro_se_cases": 5263,
+    "ch13_pro_se_dismissed_pct": 90.9,
+    "ch13_pro_se_dismissed_pct_day30": 33.9,
+    "ch13_pro_se_dismissed_pct_day60": 68.1,
+    "ch13_pro_se_dismissed_pct_day90": 82.0,
+    "ch13_pro_se_dismissals_on_day45": 40,
+    "ch13_pro_se_dismissals_on_day46": 275
+  },
+  "districts": {
+    "districts_with_100_pro_se_ch7_cases": 42,
+    "ch7_pro_se_discharge_pct_min": [
+      "New York (Eastern)",
+      38.5
+    ],
+    "ch7_pro_se_discharge_pct_max": [
+      "Kansas",
+      87.6
+    ],
+    "ch7_pro_se_discharge_pct_median": 69.0,
+    "ch7_represented_discharge_pct_min": 93.5,
+    "ch7_represented_discharge_pct_max": 99.5
+  }
+}

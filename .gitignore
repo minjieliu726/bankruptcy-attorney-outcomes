@@ -1,0 +1,11 @@
+# the FJC download (116 MB) is fetched by scripts/download_data.py (see data/README.md)
+data/raw/*
+!data/raw/.gitkeep
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+.ipynb_checkpoints/

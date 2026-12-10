@@ -1,0 +1,11 @@
+[project]
+name = "bkoutcomes"
+version = "1.0.0"
+description = "Attorney representation and outcomes of U.S. consumer bankruptcy cases closed in FY 2025 (FJC Integrated Database)"
+authors = [{ name = "LIU Minjie" }]
+license = { text = "MIT" }
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

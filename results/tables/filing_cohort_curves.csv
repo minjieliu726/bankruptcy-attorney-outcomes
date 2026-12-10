@@ -1,0 +1,725 @@
+chapter,representation,day,dismissed_pct
+7,Represented,0,0.0
+7,Represented,1,0.011
+7,Represented,2,0.016
+7,Represented,3,0.026
+7,Represented,4,0.029
+7,Represented,5,0.033
+7,Represented,6,0.034
+7,Represented,7,0.036
+7,Represented,8,0.037
+7,Represented,9,0.041
+7,Represented,10,0.047
+7,Represented,11,0.05
+7,Represented,12,0.052
+7,Represented,13,0.059
+7,Represented,14,0.064
+7,Represented,15,0.082
+7,Represented,16,0.09
+7,Represented,17,0.097
+7,Represented,18,0.108
+7,Represented,19,0.124
+7,Represented,20,0.134
+7,Represented,21,0.143
+7,Represented,22,0.155
+7,Represented,23,0.167
+7,Represented,24,0.172
+7,Represented,25,0.176
+7,Represented,26,0.186
+7,Represented,27,0.19
+7,Represented,28,0.197
+7,Represented,29,0.202
+7,Represented,30,0.206
+7,Represented,31,0.213
+7,Represented,32,0.222
+7,Represented,33,0.224
+7,Represented,34,0.23
+7,Represented,35,0.24
+7,Represented,36,0.253
+7,Represented,37,0.257
+7,Represented,38,0.261
+7,Represented,39,0.274
+7,Represented,40,0.278
+7,Represented,41,0.289
+7,Represented,42,0.295
+7,Represented,43,0.302
+7,Represented,44,0.305
+7,Represented,45,0.308
+7,Represented,46,0.324
+7,Represented,47,0.336
+7,Represented,48,0.345
+7,Represented,49,0.354
+7,Represented,50,0.364
+7,Represented,51,0.385
+7,Represented,52,0.401
+7,Represented,53,0.413
+7,Represented,54,0.426
+7,Represented,55,0.433
+7,Represented,56,0.448
+7,Represented,57,0.454
+7,Represented,58,0.461
+7,Represented,59,0.467
+7,Represented,60,0.472
+7,Represented,61,0.478
+7,Represented,62,0.486
+7,Represented,63,0.491
+7,Represented,64,0.497
+7,Represented,65,0.502
+7,Represented,66,0.508
+7,Represented,67,0.523
+7,Represented,68,0.526
+7,Represented,69,0.533
+7,Represented,70,0.543
+7,Represented,71,0.547
+7,Represented,72,0.556
+7,Represented,73,0.565
+7,Represented,74,0.573
+7,Represented,75,0.587
+7,Represented,76,0.594
+7,Represented,77,0.597
+7,Represented,78,0.605
+7,Represented,79,0.608
+7,Represented,80,0.613
+7,Represented,81,0.623
+7,Represented,82,0.638
+7,Represented,83,0.644
+7,Represented,84,0.651
+7,Represented,85,0.661
+7,Represented,86,0.667
+7,Represented,87,0.671
+7,Represented,88,0.677
+7,Represented,89,0.691
+7,Represented,90,0.7
+7,Represented,91,0.714
+7,Represented,92,0.728
+7,Represented,93,0.736
+7,Represented,94,0.741
+7,Represented,95,0.747
+7,Represented,96,0.752
+7,Represented,97,0.758
+7,Represented,98,0.766
+7,Represented,99,0.773
+7,Represented,100,0.781
+7,Represented,101,0.787
+7,Represented,102,0.794
+7,Represented,103,0.799
+7,Represented,104,0.801
+7,Represented,105,0.813
+7,Represented,106,0.822
+7,Represented,107,0.83
+7,Represented,108,0.834
+7,Represented,109,0.839
+7,Represented,110,0.844
+7,Represented,111,0.848
+7,Represented,112,0.852
+7,Represented,113,0.863
+7,Represented,114,0.87
+7,Represented,115,0.873
+7,Represented,116,0.881
+7,Represented,117,0.889
+7,Represented,118,0.893
+7,Represented,119,0.896
+7,Represented,120,0.901
+7,Represented,121,0.908
+7,Represented,122,0.915
+7,Represented,123,0.918
+7,Represented,124,0.923
+7,Represented,125,0.934
+7,Represented,126,0.947
+7,Represented,127,0.954
+7,Represented,128,0.96
+7,Represented,129,0.964
+7,Represented,130,0.965
+7,Represented,131,0.97
+7,Represented,132,0.974
+7,Represented,133,0.98
+7,Represented,134,0.982
+7,Represented,135,0.985
+7,Represented,136,0.988
+7,Represented,137,0.991
+7,Represented,138,0.992
+7,Represented,139,0.996
+7,Represented,140,1.001
+7,Represented,141,1.001
+7,Represented,142,1.005
+7,Represented,143,1.008
+7,Represented,144,1.013
+7,Represented,145,1.014
+7,Represented,146,1.014
+7,Represented,147,1.019
+7,Represented,148,1.024
+7,Represented,149,1.026
+7,Represented,150,1.03
+7,Represented,151,1.032
+7,Represented,152,1.034
+7,Represented,153,1.04
+7,Represented,154,1.042
+7,Represented,155,1.044
+7,Represented,156,1.044
+7,Represented,157,1.046
+7,Represented,158,1.048
+7,Represented,159,1.052
+7,Represented,160,1.055
+7,Represented,161,1.058
+7,Represented,162,1.059
+7,Represented,163,1.06
+7,Represented,164,1.063
+7,Represented,165,1.068
+7,Represented,166,1.068
+7,Represented,167,1.071
+7,Represented,168,1.076
+7,Represented,169,1.078
+7,Represented,170,1.085
+7,Represented,171,1.088
+7,Represented,172,1.09
+7,Represented,173,1.09
+7,Represented,174,1.093
+7,Represented,175,1.094
+7,Represented,176,1.095
+7,Represented,177,1.095
+7,Represented,178,1.097
+7,Represented,179,1.102
+7,Represented,180,1.104
+7,Pro se,0,0.223
+7,Pro se,1,0.32
+7,Pro se,2,0.376
+7,Pro se,3,0.46
+7,Pro se,4,0.543
+7,Pro se,5,0.571
+7,Pro se,6,0.585
+7,Pro se,7,0.641
+7,Pro se,8,0.697
+7,Pro se,9,0.822
+7,Pro se,10,0.975
+7,Pro se,11,1.24
+7,Pro se,12,1.393
+7,Pro se,13,1.616
+7,Pro se,14,1.811
+7,Pro se,15,2.299
+7,Pro se,16,2.982
+7,Pro se,17,3.776
+7,Pro se,18,4.556
+7,Pro se,19,5.016
+7,Pro se,20,5.657
+7,Pro se,21,6.256
+7,Pro se,22,6.744
+7,Pro se,23,7.176
+7,Pro se,24,7.51
+7,Pro se,25,7.942
+7,Pro se,26,8.109
+7,Pro se,27,8.388
+7,Pro se,28,8.722
+7,Pro se,29,9.057
+7,Pro se,30,9.168
+7,Pro se,31,9.433
+7,Pro se,32,9.67
+7,Pro se,33,10.046
+7,Pro se,34,10.353
+7,Pro se,35,10.673
+7,Pro se,36,11.119
+7,Pro se,37,11.453
+7,Pro se,38,11.648
+7,Pro se,39,11.913
+7,Pro se,40,12.22
+7,Pro se,41,12.665
+7,Pro se,42,13.195
+7,Pro se,43,13.418
+7,Pro se,44,13.724
+7,Pro se,45,13.919
+7,Pro se,46,14.923
+7,Pro se,47,15.578
+7,Pro se,48,16.121
+7,Pro se,49,16.414
+7,Pro se,50,16.623
+7,Pro se,51,16.762
+7,Pro se,52,16.915
+7,Pro se,53,17.054
+7,Pro se,54,17.319
+7,Pro se,55,17.556
+7,Pro se,56,17.807
+7,Pro se,57,18.03
+7,Pro se,58,18.197
+7,Pro se,59,18.336
+7,Pro se,60,18.49
+7,Pro se,61,18.615
+7,Pro se,62,18.796
+7,Pro se,63,19.047
+7,Pro se,64,19.214
+7,Pro se,65,19.367
+7,Pro se,66,19.423
+7,Pro se,67,19.507
+7,Pro se,68,19.59
+7,Pro se,69,19.758
+7,Pro se,70,19.98
+7,Pro se,71,20.092
+7,Pro se,72,20.217
+7,Pro se,73,20.329
+7,Pro se,74,20.44
+7,Pro se,75,20.496
+7,Pro se,76,20.538
+7,Pro se,77,20.747
+7,Pro se,78,20.872
+7,Pro se,79,20.97
+7,Pro se,80,21.067
+7,Pro se,81,21.137
+7,Pro se,82,21.221
+7,Pro se,83,21.36
+7,Pro se,84,21.527
+7,Pro se,85,21.666
+7,Pro se,86,21.82
+7,Pro se,87,21.903
+7,Pro se,88,22.015
+7,Pro se,89,22.112
+7,Pro se,90,22.196
+7,Pro se,91,22.335
+7,Pro se,92,22.377
+7,Pro se,93,22.475
+7,Pro se,94,22.544
+7,Pro se,95,22.572
+7,Pro se,96,22.67
+7,Pro se,97,22.753
+7,Pro se,98,22.809
+7,Pro se,99,22.865
+7,Pro se,100,22.934
+7,Pro se,101,23.032
+7,Pro se,102,23.129
+7,Pro se,103,23.143
+7,Pro se,104,23.199
+7,Pro se,105,23.255
+7,Pro se,106,23.352
+7,Pro se,107,23.408
+7,Pro se,108,23.464
+7,Pro se,109,23.534
+7,Pro se,110,23.561
+7,Pro se,111,23.603
+7,Pro se,112,23.659
+7,Pro se,113,23.743
+7,Pro se,114,23.798
+7,Pro se,115,23.854
+7,Pro se,116,23.924
+7,Pro se,117,23.952
+7,Pro se,118,24.049
+7,Pro se,119,24.188
+7,Pro se,120,24.23
+7,Pro se,121,24.244
+7,Pro se,122,24.328
+7,Pro se,123,24.37
+7,Pro se,124,24.397
+7,Pro se,125,24.425
+7,Pro se,126,24.523
+7,Pro se,127,24.579
+7,Pro se,128,24.62
+7,Pro se,129,24.704
+7,Pro se,130,24.732
+7,Pro se,131,24.746
+7,Pro se,132,24.76
+7,Pro se,133,24.857
+7,Pro se,134,24.871
+7,Pro se,135,24.899
+7,Pro se,136,24.955
+7,Pro se,137,24.983
+7,Pro se,138,25.024
+7,Pro se,139,25.038
+7,Pro se,140,25.108
+7,Pro se,141,25.122
+7,Pro se,142,25.219
+7,Pro se,143,25.233
+7,Pro se,144,25.247
+7,Pro se,145,25.247
+7,Pro se,146,25.289
+7,Pro se,147,25.289
+7,Pro se,148,25.303
+7,Pro se,149,25.359
+7,Pro se,150,25.415
+7,Pro se,151,25.442
+7,Pro se,152,25.456
+7,Pro se,153,25.456
+7,Pro se,154,25.456
+7,Pro se,155,25.484
+7,Pro se,156,25.54
+7,Pro se,157,25.568
+7,Pro se,158,25.568
+7,Pro se,159,25.568
+7,Pro se,160,25.582
+7,Pro se,161,25.637
+7,Pro se,162,25.651
+7,Pro se,163,25.665
+7,Pro se,164,25.665
+7,Pro se,165,25.679
+7,Pro se,166,25.721
+7,Pro se,167,25.777
+7,Pro se,168,25.805
+7,Pro se,169,25.833
+7,Pro se,170,25.846
+7,Pro se,171,25.86
+7,Pro se,172,25.874
+7,Pro se,173,25.93
+7,Pro se,174,25.958
+7,Pro se,175,26.0
+7,Pro se,176,26.014
+7,Pro se,177,26.042
+7,Pro se,178,26.042
+7,Pro se,179,26.042
+7,Pro se,180,26.055
+13,Represented,0,0.002
+13,Represented,1,0.016
+13,Represented,2,0.017
+13,Represented,3,0.023
+13,Represented,4,0.035
+13,Represented,5,0.052
+13,Represented,6,0.059
+13,Represented,7,0.066
+13,Represented,8,0.078
+13,Represented,9,0.088
+13,Represented,10,0.099
+13,Represented,11,0.113
+13,Represented,12,0.123
+13,Represented,13,0.14
+13,Represented,14,0.154
+13,Represented,15,0.199
+13,Represented,16,0.232
+13,Represented,17,0.274
+13,Represented,18,0.334
+13,Represented,19,0.39
+13,Represented,20,0.44
+13,Represented,21,0.483
+13,Represented,22,0.513
+13,Represented,23,0.561
+13,Represented,24,0.587
+13,Represented,25,0.637
+13,Represented,26,0.674
+13,Represented,27,0.736
+13,Represented,28,0.793
+13,Represented,29,0.861
+13,Represented,30,0.914
+13,Represented,31,0.952
+13,Represented,32,1.004
+13,Represented,33,1.042
+13,Represented,34,1.101
+13,Represented,35,1.174
+13,Represented,36,1.238
+13,Represented,37,1.273
+13,Represented,38,1.307
+13,Represented,39,1.361
+13,Represented,40,1.396
+13,Represented,41,1.444
+13,Represented,42,1.505
+13,Represented,43,1.576
+13,Represented,44,1.614
+13,Represented,45,1.659
+13,Represented,46,1.777
+13,Represented,47,1.862
+13,Represented,48,1.945
+13,Represented,49,2.073
+13,Represented,50,2.144
+13,Represented,51,2.208
+13,Represented,52,2.287
+13,Represented,53,2.374
+13,Represented,54,2.44
+13,Represented,55,2.514
+13,Represented,56,2.611
+13,Represented,57,2.665
+13,Represented,58,2.715
+13,Represented,59,2.771
+13,Represented,60,2.835
+13,Represented,61,2.883
+13,Represented,62,2.975
+13,Represented,63,3.075
+13,Represented,64,3.148
+13,Represented,65,3.219
+13,Represented,66,3.299
+13,Represented,67,3.368
+13,Represented,68,3.432
+13,Represented,69,3.546
+13,Represented,70,3.664
+13,Represented,71,3.787
+13,Represented,72,3.896
+13,Represented,73,4.004
+13,Represented,74,4.088
+13,Represented,75,4.165
+13,Represented,76,4.279
+13,Represented,77,4.431
+13,Represented,78,4.572
+13,Represented,79,4.677
+13,Represented,80,4.776
+13,Represented,81,4.859
+13,Represented,82,4.94
+13,Represented,83,5.06
+13,Represented,84,5.176
+13,Represented,85,5.281
+13,Represented,86,5.385
+13,Represented,87,5.482
+13,Represented,88,5.579
+13,Represented,89,5.673
+13,Represented,90,5.773
+13,Represented,91,5.908
+13,Represented,92,6.033
+13,Represented,93,6.12
+13,Represented,94,6.206
+13,Represented,95,6.296
+13,Represented,96,6.378
+13,Represented,97,6.473
+13,Represented,98,6.622
+13,Represented,99,6.774
+13,Represented,100,6.894
+13,Represented,101,7.01
+13,Represented,102,7.098
+13,Represented,103,7.165
+13,Represented,104,7.276
+13,Represented,105,7.403
+13,Represented,106,7.519
+13,Represented,107,7.59
+13,Represented,108,7.688
+13,Represented,109,7.78
+13,Represented,110,7.87
+13,Represented,111,7.974
+13,Represented,112,8.118
+13,Represented,113,8.234
+13,Represented,114,8.322
+13,Represented,115,8.397
+13,Represented,116,8.483
+13,Represented,117,8.559
+13,Represented,118,8.656
+13,Represented,119,8.795
+13,Represented,120,8.899
+13,Represented,121,8.961
+13,Represented,122,9.037
+13,Represented,123,9.095
+13,Represented,124,9.152
+13,Represented,125,9.23
+13,Represented,126,9.366
+13,Represented,127,9.462
+13,Represented,128,9.543
+13,Represented,129,9.616
+13,Represented,130,9.699
+13,Represented,131,9.761
+13,Represented,132,9.87
+13,Represented,133,9.966
+13,Represented,134,10.063
+13,Represented,135,10.132
+13,Represented,136,10.229
+13,Represented,137,10.277
+13,Represented,138,10.315
+13,Represented,139,10.397
+13,Represented,140,10.495
+13,Represented,141,10.589
+13,Represented,142,10.684
+13,Represented,143,10.766
+13,Represented,144,10.821
+13,Represented,145,10.878
+13,Represented,146,10.979
+13,Represented,147,11.053
+13,Represented,148,11.121
+13,Represented,149,11.178
+13,Represented,150,11.257
+13,Represented,151,11.316
+13,Represented,152,11.354
+13,Represented,153,11.411
+13,Represented,154,11.527
+13,Represented,155,11.597
+13,Represented,156,11.645
+13,Represented,157,11.709
+13,Represented,158,11.779
+13,Represented,159,11.811
+13,Represented,160,11.886
+13,Represented,161,11.976
+13,Represented,162,12.047
+13,Represented,163,12.099
+13,Represented,164,12.139
+13,Represented,165,12.184
+13,Represented,166,12.227
+13,Represented,167,12.291
+13,Represented,168,12.357
+13,Represented,169,12.407
+13,Represented,170,12.466
+13,Represented,171,12.532
+13,Represented,172,12.561
+13,Represented,173,12.603
+13,Represented,174,12.689
+13,Represented,175,12.75
+13,Represented,176,12.798
+13,Represented,177,12.845
+13,Represented,178,12.904
+13,Represented,179,12.94
+13,Represented,180,12.975
+13,Pro se,0,0.133
+13,Pro se,1,0.38
+13,Pro se,2,0.494
+13,Pro se,3,0.684
+13,Pro se,4,0.817
+13,Pro se,5,0.912
+13,Pro se,6,1.045
+13,Pro se,7,1.216
+13,Pro se,8,1.577
+13,Pro se,9,2.09
+13,Pro se,10,2.584
+13,Pro se,11,3.135
+13,Pro se,12,3.686
+13,Pro se,13,4.446
+13,Pro se,14,4.864
+13,Pro se,15,7.315
+13,Pro se,16,10.108
+13,Pro se,17,14.022
+13,Pro se,18,17.12
+13,Pro se,19,19.134
+13,Pro se,20,21.718
+13,Pro se,21,23.77
+13,Pro se,22,25.062
+13,Pro se,23,26.316
+13,Pro se,24,27.171
+13,Pro se,25,28.577
+13,Pro se,26,29.432
+13,Pro se,27,30.952
+13,Pro se,28,32.092
+13,Pro se,29,33.232
+13,Pro se,30,33.916
+13,Pro se,31,34.695
+13,Pro se,32,35.493
+13,Pro se,33,36.196
+13,Pro se,34,37.146
+13,Pro se,35,38.514
+13,Pro se,36,39.977
+13,Pro se,37,41.003
+13,Pro se,38,41.934
+13,Pro se,39,42.827
+13,Pro se,40,43.283
+13,Pro se,41,44.29
+13,Pro se,42,45.658
+13,Pro se,43,46.703
+13,Pro se,44,47.406
+13,Pro se,45,48.166
+13,Pro se,46,53.392
+13,Pro se,47,56.204
+13,Pro se,48,59.187
+13,Pro se,49,60.783
+13,Pro se,50,61.676
+13,Pro se,51,62.55
+13,Pro se,52,63.424
+13,Pro se,53,64.089
+13,Pro se,54,64.507
+13,Pro se,55,65.286
+13,Pro se,56,66.027
+13,Pro se,57,66.54
+13,Pro se,58,66.825
+13,Pro se,59,67.49
+13,Pro se,60,68.098
+13,Pro se,61,68.611
+13,Pro se,62,69.314
+13,Pro se,63,70.416
+13,Pro se,64,71.043
+13,Pro se,65,71.461
+13,Pro se,66,71.974
+13,Pro se,67,72.411
+13,Pro se,68,72.81
+13,Pro se,69,73.494
+13,Pro se,70,74.216
+13,Pro se,71,74.729
+13,Pro se,72,75.337
+13,Pro se,73,76.04
+13,Pro se,74,76.344
+13,Pro se,75,76.629
+13,Pro se,76,77.047
+13,Pro se,77,77.636
+13,Pro se,78,78.32
+13,Pro se,79,78.643
+13,Pro se,80,79.023
+13,Pro se,81,79.27
+13,Pro se,82,79.498
+13,Pro se,83,79.821
+13,Pro se,84,80.239
+13,Pro se,85,80.619
+13,Pro se,86,81.037
+13,Pro se,87,81.322
+13,Pro se,88,81.588
+13,Pro se,89,81.759
+13,Pro se,90,82.025
+13,Pro se,91,82.443
+13,Pro se,92,82.709
+13,Pro se,93,82.937
+13,Pro se,94,83.146
+13,Pro se,95,83.356
+13,Pro se,96,83.508
+13,Pro se,97,83.736
+13,Pro se,98,84.097
+13,Pro se,99,84.287
+13,Pro se,100,84.496
+13,Pro se,101,84.629
+13,Pro se,102,84.819
+13,Pro se,103,84.971
+13,Pro se,104,85.199
+13,Pro se,105,85.351
+13,Pro se,106,85.56
+13,Pro se,107,85.712
+13,Pro se,108,85.826
+13,Pro se,109,85.997
+13,Pro se,110,86.111
+13,Pro se,111,86.187
+13,Pro se,112,86.339
+13,Pro se,113,86.453
+13,Pro se,114,86.491
+13,Pro se,115,86.567
+13,Pro se,116,86.662
+13,Pro se,117,86.814
+13,Pro se,118,86.947
+13,Pro se,119,87.023
+13,Pro se,120,87.251
+13,Pro se,121,87.327
+13,Pro se,122,87.403
+13,Pro se,123,87.498
+13,Pro se,124,87.536
+13,Pro se,125,87.631
+13,Pro se,126,87.745
+13,Pro se,127,87.935
+13,Pro se,128,88.011
+13,Pro se,129,88.163
+13,Pro se,130,88.239
+13,Pro se,131,88.334
+13,Pro se,132,88.391
+13,Pro se,133,88.524
+13,Pro se,134,88.562
+13,Pro se,135,88.657
+13,Pro se,136,88.714
+13,Pro se,137,88.771
+13,Pro se,138,88.809
+13,Pro se,139,88.961
+13,Pro se,140,88.999
+13,Pro se,141,89.056
+13,Pro se,142,89.151
+13,Pro se,143,89.208
+13,Pro se,144,89.246
+13,Pro se,145,89.322
+13,Pro se,146,89.341
+13,Pro se,147,89.417
+13,Pro se,148,89.417
+13,Pro se,149,89.493
+13,Pro se,150,89.512
+13,Pro se,151,89.55
+13,Pro se,152,89.607
+13,Pro se,153,89.683
+13,Pro se,154,89.74
+13,Pro se,155,89.816
+13,Pro se,156,89.835
+13,Pro se,157,89.873
+13,Pro se,158,89.987
+13,Pro se,159,90.006
+13,Pro se,160,90.063
+13,Pro se,161,90.101
+13,Pro se,162,90.158
+13,Pro se,163,90.158
+13,Pro se,164,90.215
+13,Pro se,165,90.234
+13,Pro se,166,90.291
+13,Pro se,167,90.348
+13,Pro se,168,90.424
+13,Pro se,169,90.443
+13,Pro se,170,90.481
+13,Pro se,171,90.519
+13,Pro se,172,90.538
+13,Pro se,173,90.576
+13,Pro se,174,90.595
+13,Pro se,175,90.595
+13,Pro se,176,90.614
+13,Pro se,177,90.709
+13,Pro se,178,90.747
+13,Pro se,179,90.842
+13,Pro se,180,90.88

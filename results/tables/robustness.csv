@@ -1,0 +1,9 @@
+chapter,specification,cases,pro_se_cases,estimate_pp,se_pp
+7,Baseline: pro se at filing,309176,22555,-25.927,1.942
+7,Pro se at closing instead of at filing,309176,22732,-26.035,1.888
+7,"Cases with schedules filed, plus income, debt and homeownership",299525,16093,-15.297,1.162
+7,Single (non-joint) petitions only,261692,21048,-25.416,1.826
+13,Baseline: pro se at filing,196254,16106,-36.701,1.918
+13,Pro se at closing instead of at filing,196254,16311,-35.895,1.796
+13,"Cases with schedules filed, plus income, debt and homeownership",178425,3780,-29.964,2.262
+13,Single (non-joint) petitions only,157356,15507,-35.872,1.858

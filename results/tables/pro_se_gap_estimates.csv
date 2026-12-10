@@ -1,0 +1,17 @@
+chapter,outcome,cases,pro_se_cases,estimator,estimate_pp,ci_low_pp,ci_high_pp,pro_se_matched_pct,se_pp
+7,discharged,309176,22555,Raw difference,-29.313,,,,
+7,discharged,309176,22555,Exact match: district and petition profile,-23.515,-27.725,-20.108,88.247,
+7,discharged,309176,22555,"Linear probability, district fixed effects",-25.927,-29.734,-22.12,,1.942
+7,discharged,309176,22555,"Logit, district fixed effects (effect on pro se filers)",-26.754,,,,
+7,dismissed,309176,22555,Raw difference,26.423,,,,
+7,dismissed,309176,22555,Exact match: district and petition profile,21.618,18.437,25.926,88.247,
+7,dismissed,309176,22555,"Linear probability, district fixed effects",23.703,19.696,27.71,,2.044
+7,dismissed,309176,22555,"Logit, district fixed effects (effect on pro se filers)",24.51,,,,
+13,discharged,196254,16106,Raw difference,-48.162,,,,
+13,discharged,196254,16106,Exact match: district and petition profile,-32.255,-38.088,-26.038,84.863,
+13,discharged,196254,16106,"Linear probability, district fixed effects",-36.701,-40.461,-32.941,,1.918
+13,discharged,196254,16106,"Logit, district fixed effects (effect on pro se filers)",-34.216,,,,
+13,dismissed,196254,16106,Raw difference,49.915,,,,
+13,dismissed,196254,16106,Exact match: district and petition profile,34.772,27.909,41.283,84.863,
+13,dismissed,196254,16106,"Linear probability, district fixed effects",39.09,35.076,43.103,,2.048
+13,dismissed,196254,16106,"Logit, district fixed effects (effect on pro se filers)",36.617,,,,
