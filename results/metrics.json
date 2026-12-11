@@ -42,6 +42,12 @@
     "exact_match_pro_se_matched_pct": 88.2,
     "discharge_gap_pp_lpm_fe_se": 1.94,
     "discharge_gap_pp_with_schedules_and_finances": -15.3,
+    "oster_delta_for_zero_gap_rmax_1_3": 4.77,
+    "oster_discharge_gap_pp_at_delta_1_rmax_1_3": -20.5,
+    "oster_delta_for_zero_gap_rmax_2": 1.43,
+    "oster_discharge_gap_pp_at_delta_1_rmax_2": -7.8,
+    "oster_r2_without_controls": 0.132,
+    "oster_r2_with_controls_and_districts": 0.163,
     "represented_discharges_filed_2019_2020_pct": 0.4
   },
   "chapter_13": {
@@ -77,6 +83,12 @@
     "exact_match_pro_se_matched_pct": 84.9,
     "discharge_gap_pp_lpm_fe_se": 1.92,
     "discharge_gap_pp_with_schedules_and_finances": -30.0,
+    "oster_delta_for_zero_gap_rmax_1_3": 5.87,
+    "oster_discharge_gap_pp_at_delta_1_rmax_1_3": -30.4,
+    "oster_delta_for_zero_gap_rmax_2": 1.76,
+    "oster_discharge_gap_pp_at_delta_1_rmax_2": -15.9,
+    "oster_r2_without_controls": 0.07,
+    "oster_r2_with_controls_and_districts": 0.156,
     "represented_discharges_filed_2019_2020_pct": 67.0
   },
   "representation_changes": {

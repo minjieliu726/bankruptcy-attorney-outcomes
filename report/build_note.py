@@ -128,6 +128,7 @@ def table(header, rows, right=(), last=True, sections=()):
 def build_html(fonts: Path | None) -> str:
     M = json.loads((RES / "metrics.json").read_text())
     c7, c13, coh, dist = M["chapter_7"], M["chapter_13"], M["filing_cohort"], M["districts"]
+    deltas = ("oster_delta_for_zero_gap_rmax_1_3", "oster_delta_for_zero_gap_rmax_2")
     prof = pd.read_csv(TAB / "filer_profile.csv")
     shares = pd.read_csv(TAB / "outcome_shares.csv")
     dur = pd.read_csv(TAB / "days_to_disposition.csv")
@@ -270,8 +271,10 @@ mostly on paperwork: of the chapter 13 petitions filed pro se between October 20
 Bankruptcy Code dismisses cases whose required documents are missing. Compared with represented debtors in the same
 district who share their petition profile, pro se debtors were discharged {pts(c7['discharge_gap_pp_exact_match'])}
 percentage points less often in chapter 7 and {pts(c13['discharge_gap_pp_exact_match'])} points less often in
-chapter 13; fixed-effects regressions give similar answers. For pro se debtors the discharge rate depends strongly on
-the district; for represented debtors it barely does. These are associations, not the causal effect of hiring a lawyer.
+chapter 13; fixed-effects regressions give similar answers. To remove the gap, selection on unrecorded traits would
+have to be {min(c[k] for c in (c7, c13) for k in deltas):.1f} to {max(c[k] for c in (c7, c13) for k in deltas):.1f} times as strong as selection on the recorded
+ones, depending on the assumption made. For pro se debtors the discharge rate depends strongly on the district; for
+represented debtors it barely does. These are associations, not the causal effect of hiring a lawyer.
 </div>
 
 <div class="tiles">
@@ -394,6 +397,23 @@ for linear models; none for the logit). Chapter 7: {n(c7['cases'])} cases; chapt
 parentheses: standard errors clustered by district. Controls: filing-fee status, joint petition, prior filing in eight
 years, estimated asset and liability ranges; districts with fewer than 100 cases in a chapter share one fixed effect.</div>
 
+<p>How strong would selection on unrecorded traits have to be to explain the gap away? Oster's (2019)
+coefficient-stability method infers it from how much the gap and the R² move when the recorded controls and district
+fixed effects are added to a regression of discharge on representation. In chapter 7 they move the gap from
+{pts(c7['discharge_gap_pp_raw'])} to {pts(c7['discharge_gap_pp_lpm_fe'])} points while the R² rises from
+{c7['oster_r2_without_controls']:.2f} to {c7['oster_r2_with_controls_and_districts']:.2f}; in chapter 13, from
+{pts(c13['discharge_gap_pp_raw'])} to {pts(c13['discharge_gap_pp_lpm_fe'])} while it rises from
+{c13['oster_r2_without_controls']:.2f} to {c13['oster_r2_with_controls_and_districts']:.2f}. If, as Oster suggests, no model could explain
+more than 1.3 times the R² of the controlled regression, the unrecorded traits would have to be related to
+representation {c7['oster_delta_for_zero_gap_rmax_1_3']:.1f} (chapter 7) and {c13['oster_delta_for_zero_gap_rmax_1_3']:.1f} (chapter 13) times as
+strongly as the recorded ones to remove the gap; if they were exactly as strongly related, the gap would still be
+{pts(c7['oster_discharge_gap_pp_at_delta_1_rmax_1_3'])} and {pts(c13['oster_discharge_gap_pp_at_delta_1_rmax_1_3'])} points. With a
+stricter bound of twice the R², the thresholds fall to {c7['oster_delta_for_zero_gap_rmax_2']:.1f} and
+{c13['oster_delta_for_zero_gap_rmax_2']:.1f} and the gap under equal selection to {pts(c7['oster_discharge_gap_pp_at_delta_1_rmax_2'])} and
+{pts(c13['oster_discharge_gap_pp_at_delta_1_rmax_2'])} points. The sign of the gap survives under both bounds, but its size, in chapter 7
+especially, depends on how much the unrecorded traits matter, and the benchmark is only as informative as the
+recorded controls, which describe the petition rather than the debtor.</p>
+
 <h2><span class="no">6</span>Where the case is filed</h2>
 <p>For represented chapter 7 debtors the court hardly matters: across the {dist['districts_with_100_pro_se_ch7_cases']}
 districts with at least 100 pro se chapter 7 cases, their discharge rate stays between
@@ -412,7 +432,8 @@ is jittered only to separate dots. Black tick: median district.</div></div>
 <ul>
 <li><b>Association, not a causal effect.</b> Who hires a lawyer is not random, and the database records nothing about
 a debtor beyond the petition: not education, the complexity of the finances, or why the debtor filed alone. The
-estimates say how much worse comparable pro se debtors fare, not what a lawyer would change for a given debtor.</li>
+estimates say how much worse comparable pro se debtors fare, not what a lawyer would change for a given debtor.
+Section 5 shows how strong that selection would have to be to explain the gap away.</li>
 <li><b>No attorney identities.</b> The database flags whether a debtor is represented but does not name lawyers, so
 the performance of individual lawyers or firms cannot be compared.</li>
 <li><b>Closed cases mix filing years.</b> Chapter 13 discharges in FY 2025 mostly end plans begun in 2019 or 2020, while
@@ -437,6 +458,8 @@ extracts byte for byte.</p>
 FY 2025 file <span class="sans" style="font-size:8pt">cpbankfy25_0.zip</span>, SHA-256 {M['source']['sha256'][:16]}…;
 <a href="https://fjc.gov/node/13181">fjc.gov/node/13181</a>, accessed 10 December 2026.</p>
 <p>Federal Judicial Center (2023). <i>Bankruptcy Petition NewSTATS Snapshots (BPNS) Database Codebook</i>. February 2023.</p>
+<p>Oster, E. (2019). Unobservable selection and coefficient stability: Theory and evidence. <i>Journal of Business
+&amp; Economic Statistics, 37</i>(2), 187–204.</p>
 <p>11 U.S.C. § 521(i): automatic dismissal of a voluntary chapter 7 or 13 case if the required information is not filed
 within 45 days of the petition.</p>
 <p>11 U.S.C. § 1322(d): length of a chapter 13 plan (three or five years).</p>
@@ -486,6 +509,8 @@ def main() -> None:
     ap.add_argument("--out", type=Path, default=OUT)
     ap.add_argument("--fonts", type=Path, default=None)
     args = ap.parse_args()
+    args.out = args.out.resolve()  # relative paths work too (the browser needs absolute file URIs)
+    args.fonts = args.fonts.resolve() if args.fonts else None
     html = build_html(args.fonts)
     html_path = args.out.with_suffix(".html")
     html_path.write_text(html, encoding="utf-8")

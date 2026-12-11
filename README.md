@@ -19,7 +19,7 @@ rebuilds every table, figure and number from the public file, and the test suite
 | How often are debtors discharged? | Chapter 7: **97.5%** with a lawyer, **68.2%** pro se. Chapter 13: **50.3%** with a lawyer, **2.1%** pro se |
 | Why do pro se cases fail? | Mostly paperwork: **17.0%** (ch. 7) and **60.0%** (ch. 13) of pro se cases were dismissed for an unpaid filing fee or missing documents, against 0.6% and 2.9% with a lawyer |
 | How fast? | **90.9%** of pro se chapter 13 petitions filed Oct 2024–Jan 2025 were dismissed within 180 days (13.0% with a lawyer). Dismissals jump on day 46, when 11 U.S.C. § 521(i) dismisses cases without their schedules |
-| Is it the lawyer or the debtor? | Comparing debtors in the same district with the same petition profile, the discharge gap is **23.5 points** (ch. 7) and **32.3 points** (ch. 13); regression estimates are 25.9–26.8 and 34.2–36.7 |
+| Is it the lawyer or the debtor? | Comparing debtors in the same district with the same petition profile, the discharge gap is **23.5 points** (ch. 7) and **32.3 points** (ch. 13); regression estimates are 25.9–26.8 and 34.2–36.7. To remove the gap, selection on unrecorded traits would have to be **1.4 to 5.9 times** as strong as on the recorded ones (Oster, 2019) |
 | Does the court matter? | Across 42 districts the pro se chapter 7 discharge rate ranges from **38.5%** to **87.6%**; with a lawyer it stays between 93.5% and 99.5% |
 | Who files alone? | 7.65% of closed cases. In chapter 7, 34.6% of pro se filers had the filing fee waived, against 1.7% of represented filers |
 
@@ -71,6 +71,10 @@ flowchart LR
     averaged over pro se cases; 95% interval from 1,000 district bootstrap draws.
   - *Linear probability model* with district fixed effects and district-clustered standard errors.
   - *Logit* with district fixed effects: mean change in predicted probability over pro se cases.
+- **Sensitivity to unobserved selection**: Oster's (2019) coefficient stability, from how much the gap and the R²
+  move when the controls and district fixed effects are added: the selection on unrecorded traits, relative to the
+  recorded ones, that would remove the gap (δ), and the gap if both were equally strong (δ = 1), for a maximum R² of
+  1.3 times the controlled R² (Oster's rule of thumb) and, more strictly, twice it.
 - **Filing cohort**: every petition filed between 1 October 2024 and 31 January 2025 is followed for 180 days,
   which avoids the mix of filing years in closed cases.
 
@@ -88,11 +92,24 @@ Brackets: 95% bootstrap interval; parentheses: clustered standard error. The las
 filed their schedules (71% of pro se chapter 7 and 23% of pro se chapter 13 cases), so it removes part of the
 paperwork failures that drive the gap.
 
+| Sensitivity to unobserved selection (Oster, 2019) | Chapter 7 | Chapter 13 |
+| --- | ---: | ---: |
+| R² of the discharge regression: representation only → with controls and districts | 0.13 → 0.16 | 0.07 → 0.16 |
+| δ that would remove the gap, maximum R² = 1.3 × controlled R² | 4.8 | 5.9 |
+| Gap if δ = 1 (points) | −20.5 | −30.4 |
+| δ that would remove the gap, maximum R² = 2 × controlled R² | 1.4 | 1.8 |
+| Gap if δ = 1 (points) | −7.8 | −15.9 |
+
+δ above 1 means selection on unrecorded traits would have to be stronger than selection on the recorded ones. The
+sign of the gap survives under both bounds, but its size, especially in chapter 7, depends on how much the
+unrecorded traits matter; and the recorded controls describe the petition rather than the debtor, which limits how
+much this benchmark can say.
+
 ## What this does and does not show
 
 - **Association, not a causal effect.** Who hires a lawyer is not random, and the database records nothing about
   debtors beyond the petition. The estimates say how much worse comparable pro se debtors fare, not what a lawyer
-  would change for a given debtor.
+  would change for a given debtor; the sensitivity table above shows how strong that selection would have to be.
 - **No attorney identities.** The database flags representation but does not name lawyers, so individual lawyers
   or firms cannot be compared.
 - **Closed cases mix filing years.** Two thirds of represented chapter 13 discharges in FY 2025 end plans begun in
@@ -153,6 +170,7 @@ is a tidy district-level table that can go straight into Tableau or Power BI.
 - **免责率差距大**：第 7 章有律师的免责率 97.5%，自行申请 68.2%；第 13 章分别为 50.3% 和 2.1%。
 - **失败主要卡在材料上**：自行申请的案件中，第 7 章有 17.0%、第 13 章有 60.0% 因未缴申请费或材料不全被驳回，有律师的分别只有 0.6% 和 2.9%。
 - **失败来得很快**：自行申请的第 13 章案件中，90.9% 在提交后 180 天内被驳回；第 46 天出现明显跳升，对应《破产法》第 521(i) 条的自动驳回规定。
+- **对未观测因素的敏感性**：按 Oster（2019）系数稳定性方法，未记录的债务人特征与是否请律师的关联，至少要达到已记录特征的 1.4–5.9 倍（取决于对最大 R² 的假设），才能把差距完全解释掉；差距的方向稳健，但第 7 章的幅度对这一假设较敏感。
 - **控制差异后仍显著**：在同一地区、申请材料特征相同的债务人之间比较，第 7 章免责率差 23.5 个百分点，第 13 章差 32.3 个百分点；回归估计分别为 25.9–26.8 和 34.2–36.7 个百分点。
 - **地区差异明显**：42 个地区中，自行申请的第 7 章免责率从 38.5% 到 87.6% 不等；有律师的始终在 93.5%–99.5% 之间。
 

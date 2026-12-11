@@ -2,7 +2,7 @@ import numpy as np
 import pandas as pd
 import statsmodels.api as sm
 
-from bkoutcomes.analysis import cohort_curves, exact_match, fe_groups, fe_lpm, logit_att
+from bkoutcomes.analysis import cohort_curves, exact_match, fe_groups, fe_lpm, logit_att, oster_sensitivity
 
 DISTRICTS = list("ABCDEFGHIJ")
 
@@ -83,3 +83,29 @@ def test_cohort_curves_are_cumulative_and_end_at_the_window_share():
     assert np.isclose(pro[-1], 25.0)          # one of four dismissed within 180 days
     rep = curves[curves["representation"] == "Represented"]["dismissed_pct"].to_numpy()
     assert rep[29] == 0 and np.isclose(rep[30], 50.0)
+
+
+def test_oster_sensitivity_matches_direct_regressions():
+    rng = np.random.default_rng(31)
+    n = 4000
+    district = rng.choice(["A", "B", "C", "D"], n)
+    fee = rng.choice(["Paid in full", "Installments", "Waived"], n, p=[0.7, 0.2, 0.1])
+    prior = rng.integers(0, 2, n)
+    pro_se = (rng.random(n) < 0.1 + 0.2 * (fee == "Waived") + 0.1 * prior).astype(int)
+    y = (rng.random(n) < 0.9 - 0.25 * pro_se - 0.1 * prior - 0.05 * (district == "D")).astype(int)
+    df = pd.DataFrame({"chapter": 7, "district": district, "fee": fee, "prior_filing": prior, "joint": 0,
+                       "assets": "A", "liabilities": "A", "pro_se": pro_se, "discharged": y})
+    df = pd.concat([df, df.assign(chapter=13)], ignore_index=True)
+    o = oster_sensitivity(df).iloc[0]
+    d = df[df["chapter"] == 7]
+    short = sm.OLS(d["discharged"].astype(float), sm.add_constant(d["pro_se"].astype(float))).fit()
+    Z = pd.concat([d[["pro_se", "prior_filing"]].astype(float),
+                   pd.get_dummies(d["fee"], drop_first=True, dtype=float),
+                   pd.get_dummies(d["district"], drop_first=True, dtype=float)], axis=1)
+    long = sm.OLS(d["discharged"].astype(float), sm.add_constant(Z)).fit()
+    assert np.isclose(o["beta_short_pp"], 100 * short.params["pro_se"]) and np.isclose(o["r2_short"], short.rsquared)
+    assert np.isclose(o["beta_long_pp"], 100 * long.params["pro_se"]) and np.isclose(o["r2_long"], long.rsquared)
+    # the delta that removes the gap, put back into Oster's approximation, gives a zero gap
+    b0, b1, r0, r1, rmax = o["beta_short_pp"], o["beta_long_pp"], o["r2_short"], o["r2_long"], o["r2_max"]
+    assert np.isclose(b1 - o["delta_for_zero"] * (b0 - b1) * (rmax - r1) / (r1 - r0), 0, atol=1e-9)
+    assert np.isclose(o["beta_at_delta_1_pp"], b1 - (b0 - b1) * (rmax - r1) / (r1 - r0))

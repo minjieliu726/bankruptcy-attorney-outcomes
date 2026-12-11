@@ -48,6 +48,10 @@ def test_numbers_quoted_in_the_readme_and_note():
     assert (c7["discharge_gap_pp_raw"], c13["discharge_gap_pp_raw"]) == (-29.3, -48.2)
     assert (c7["discharge_gap_pp_lpm_fe"], c13["discharge_gap_pp_lpm_fe"]) == (-25.9, -36.7)
     assert (c7["discharge_gap_pp_exact_match"], c13["discharge_gap_pp_exact_match"]) == (-23.5, -32.3)
+    assert (c7["oster_delta_for_zero_gap_rmax_1_3"], c13["oster_delta_for_zero_gap_rmax_1_3"]) == (4.77, 5.87)
+    assert (c7["oster_delta_for_zero_gap_rmax_2"], c13["oster_delta_for_zero_gap_rmax_2"]) == (1.43, 1.76)
+    assert (c7["oster_discharge_gap_pp_at_delta_1_rmax_1_3"], c13["oster_discharge_gap_pp_at_delta_1_rmax_1_3"]) == (-20.5, -30.4)
+    assert (c7["oster_discharge_gap_pp_at_delta_1_rmax_2"], c13["oster_discharge_gap_pp_at_delta_1_rmax_2"]) == (-7.8, -15.9)
     assert (coh["ch13_pro_se_dismissed_pct"], coh["ch13_represented_dismissed_pct"]) == (90.9, 13.0)
     assert (coh["ch7_pro_se_dismissed_pct"], coh["ch7_represented_dismissed_pct"]) == (26.1, 1.1)
     assert M["closed_cases"]["pro_se_pct"] == 7.65

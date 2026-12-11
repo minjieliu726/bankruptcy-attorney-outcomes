@@ -177,6 +177,44 @@ def gap_estimates(df: pd.DataFrame, with_logit: bool = True) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
+def oster_sensitivity(df: pd.DataFrame, outcome: str = "discharged", treatment: str = "pro_se",
+                      rmax_multiple: float = 1.3) -> pd.DataFrame:
+    """How much unobserved selection would explain the gap away: coefficient stability (Oster, 2019).
+
+    Short regression: the outcome on the treatment alone (beta_0, R2_0). Long regression: the treatment, the
+    petition controls and district fixed effects (beta_1, R2_1, the R-squared of the model with the district
+    dummies). With R_max = min(1, 1.3 * R2_1), Oster's rule of thumb from randomised studies:
+
+    * delta: how strongly the unobservables would have to be related to the treatment, relative to the observed
+      controls, for the gap to be zero, delta = beta_1 (R2_1 - R2_0) / ((beta_0 - beta_1)(R_max - R2_1));
+      a delta above 1 means more selection on unobservables than on observables would be needed.
+    * beta at delta = 1: beta_1 - (beta_0 - beta_1)(R_max - R2_1) / (R2_1 - R2_0), the gap if unobservables were as
+      strongly related to the treatment as the observed controls.
+
+    Both use Oster's approximation, which is linear in delta.
+    """
+    rows = []
+    for ch in config.CHAPTERS:
+        d = df[df["chapter"] == ch]
+        y = d[outcome].to_numpy(float)
+        t = d[treatment].to_numpy(float)
+        sst = ((y - y.mean()) ** 2).sum()
+        b0 = np.cov(y, t, ddof=1)[0, 1] / np.var(t, ddof=1)
+        r0 = np.corrcoef(y, t)[0, 1] ** 2
+        X = design(d, treatment)
+        codes, uniq = pd.factorize(fe_groups(d))
+        Xd, yd = _demean(X.to_numpy(float), codes, len(uniq)), _demean(y, codes, len(uniq))
+        beta = np.linalg.lstsq(Xd, yd, rcond=None)[0]
+        r1 = 1 - ((yd - Xd @ beta) ** 2).sum() / sst
+        b1 = beta[list(X.columns).index(treatment)]
+        rmax = min(1.0, rmax_multiple * r1)
+        rows.append({"chapter": ch, "outcome": outcome, "cases": len(d),
+                     "beta_short_pp": 100 * b0, "r2_short": r0, "beta_long_pp": 100 * b1, "r2_long": r1, "r2_max": rmax,
+                     "delta_for_zero": b1 * (r1 - r0) / ((b0 - b1) * (rmax - r1)),
+                     "beta_at_delta_1_pp": 100 * (b1 - (b0 - b1) * (rmax - r1) / (r1 - r0))})
+    return pd.DataFrame(rows)
+
+
 def robustness(df: pd.DataFrame) -> pd.DataFrame:
     """Linear-probability estimate of the discharge gap under alternative definitions and samples."""
     rows = []

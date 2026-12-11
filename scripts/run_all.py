@@ -58,6 +58,8 @@ def main() -> None:
     changes = A.representation_changes(closed)
     gaps = A.gap_estimates(closed)
     robust = A.robustness(closed)
+    sens = pd.concat([A.oster_sensitivity(closed, rmax_multiple=k).assign(rmax_multiple=k) for k in (1.3, 2.0)],
+                     ignore_index=True)
     districts = A.district_table(closed, names)
     csum = A.cohort_summary(cohort)
     curves = A.cohort_curves(cohort)
@@ -69,6 +71,7 @@ def main() -> None:
     changes.to_csv(C.TABLES / "representation_changes.csv")
     gaps.round(3).to_csv(C.TABLES / "pro_se_gap_estimates.csv", index=False)
     robust.round(3).to_csv(C.TABLES / "robustness.csv", index=False)
+    sens.round(4).to_csv(C.TABLES / "sensitivity_unobserved_selection.csv", index=False)
     districts.round(3).to_csv(C.TABLES / "district_summary.csv", index=False)
     csum.round(3).to_csv(C.TABLES / "filing_cohort_180_days.csv", index=False)
     curves.round(3).to_csv(C.TABLES / "filing_cohort_curves.csv", index=False)
@@ -114,6 +117,12 @@ def main() -> None:
                                                      estimator="Linear probability, district fixed effects")["se_pp"], 2)
         block["discharge_gap_pp_with_schedules_and_finances"] = r(pick(
             robust, chapter=ch, specification="Cases with schedules filed, plus income, debt and homeownership")["estimate_pp"])
+        for k, key in ((1.3, "rmax_1_3"), (2.0, "rmax_2")):
+            o = pick(sens, chapter=ch, rmax_multiple=k)
+            block[f"oster_delta_for_zero_gap_{key}"] = r(o["delta_for_zero"], 2)
+            block[f"oster_discharge_gap_pp_at_delta_1_{key}"] = r(o["beta_at_delta_1_pp"])
+        block["oster_r2_without_controls"] = r(o["r2_short"], 3)
+        block["oster_r2_with_controls_and_districts"] = r(o["r2_long"], 3)
         disc_rep = sub[(sub["discharged"] == 1) & (sub["pro_se"] == 0)]
         block["represented_discharges_filed_2019_2020_pct"] = r(100 * disc_rep["filed_year"].isin([2019, 2020]).mean())
         m[f"chapter_{ch}"] = block
